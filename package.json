@@ -1,0 +1,14 @@
+{
+  "name": "vesper",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace @vesper/web",
+    "dev:api": "npm run start:dev --workspace @vesper/api",
+    "build:web": "npm run build --workspace @vesper/web",
+    "build:api": "npm run build --workspace @vesper/api"
+  }
+}
